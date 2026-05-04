@@ -1,0 +1,1 @@
+Untuk memiliki objek kendaraan yang memiliki data awal yang valid, maka kita memerlukan constructor yang memiliki parameter berupa 4 atribut yang terdapat dalam Lokomotif, terkhusus untuk Mobil memiliki 2 tambahan atribut sehingga memiliki 6 atribut yang perlu diisikan dalam argumen saat pembuatan objek kendaraan baru

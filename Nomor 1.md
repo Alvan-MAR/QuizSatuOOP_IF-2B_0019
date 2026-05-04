@@ -1,0 +1,1 @@
+Dalam soal yang sudah diberikan, kita hanya memerlukan 4 class, yakni SuperClass Lokomotif yang berfungsi untuk penyimpanan atribut umum seperti nomorPolisi, merek, tahunProduksi, dan satatusServis. Lalu 2 SubClass Mobil dan Motor di mana SubClass Motor memiliki atribut tambahan berupa jenisMesin dan kapasitasTangki, Lalu terakhir Main Class untuk menjalankan program
